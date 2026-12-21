@@ -119,7 +119,7 @@ pub fn create_xml_reader<R: io::BufRead>(inner: R) -> quick_xml::Reader<R> {
 
 /// Create an XML writer with 2-space indentation.
 pub fn create_xml_writer<W: io::Write + Send>(inner: W) -> quick_xml::Writer<W> {
-    quick_xml::Writer::new_with_indent(inner, b' ', 2)
+    quick_xml::Writer::new_with_indent(inner, ' ', 2)
 }
 
 /// Open a file and automatically decompress it based on its magic bytes.
